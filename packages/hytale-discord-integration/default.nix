@@ -19,7 +19,7 @@ in
     };
 
     patches = [
-      ./0001-Update-hytale-server-to-0.7.2.patch
+      ./0001-Update-hytale-server.patch
     ];
 
     nativeBuildInputs = [gradle_9 jdk];

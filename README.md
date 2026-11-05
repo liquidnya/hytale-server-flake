@@ -85,12 +85,18 @@ This project has the following known issues:
 
 To add a hytale server mod to this repository please create a GitHub issue.
 
-To update a hytale server mod you can use:
+To update a hytale server mod:
 
-```bash
-# this will update packages/hytale-discord-integration/deps.json
-bash -c '$(nix build --print-out-paths --no-link .#hytale-discord-integration.mitmCache.updateScript)'
-```
+1. Look at the available versions: <https://maven.hytale.com/release/com/hypixel/hytale/Server/maven-metadata.xml>
+
+2. Pick a version and update [0001-Update-hytale-server.patch](packages/hytale-discord-integration/0001-Update-hytale-server.patch)
+
+3. Run:
+
+    ```bash
+    # this will update packages/hytale-discord-integration/deps.json
+    bash -c '$(nix build --print-out-paths --no-link .#hytale-discord-integration.mitmCache.updateScript)'
+    ```
 
 ## Credits
 
