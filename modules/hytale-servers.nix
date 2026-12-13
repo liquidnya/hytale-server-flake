@@ -559,6 +559,8 @@ in {
           requires = optionalSocketDependency;
           partOf = optionalSocketDependency;
           after = ["network.target"];
+          # hytale 0.8.1 brings libquiche.so which needs libstdc++.so.6
+          environment.LD_LIBRARY_PATH = lib.makeLibraryPath [pkgs.stdenv.cc.cc.lib];
 
           path = with pkgs; [
             # infocmp
