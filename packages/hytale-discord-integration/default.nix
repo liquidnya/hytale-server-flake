@@ -9,7 +9,7 @@
 in
   stdenv.mkDerivation (finalAttrs: {
     pname = "hytale-discord-integration";
-    version = "0.3.2+hytale-0.7.2";
+    version = "0.3.2+hytale-0.8.1";
 
     src = fetchFromGitHub {
       owner = "ErdbeerbaerLP";
