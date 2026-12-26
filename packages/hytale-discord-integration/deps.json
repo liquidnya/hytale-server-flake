@@ -2,9 +2,9 @@
  "!comment": "This is a nixpkgs Gradle dependency lockfile. For more details, refer to the Gradle section in the nixpkgs manual.",
  "!version": 1,
  "https://maven.hytale.com": {
-  "release/com/hypixel/hytale#Server/0.8.1": {
-   "jar": "sha256-eV8t07jSBeRuNh+cZ5GkmLJFRhTXHvrs6soxxKNKmqA=",
-   "pom": "sha256-RqYukCzBCRlJFqKStZI8GuZmPIfSQeQ3lGt5+0urcKg="
+  "release/com/hypixel/hytale#Server/0.8.3": {
+   "jar": "sha256-oZVBwk4fwT9g9LDcYTdfe++BtCPNH82QBqGCDP2fZuo=",
+   "pom": "sha256-i/8wXAzmsISONm8pFQ3lMP17oa+Shc2m/Emy2bqzu64="
   }
  },
  "https://plugins.gradle.org/m2": {
